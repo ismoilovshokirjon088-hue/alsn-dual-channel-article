@@ -1,0 +1,223 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="184.6mm" height="105.6mm" viewBox="0 0 1000 572" font-family="Calibri, Carlito, Arial, sans-serif">
+<defs></defs>
+<rect x="0" y="0" width="1000" height="572" fill="#FFFFFF"/>
+<text x="20" y="28.0" font-size="15.4" text-anchor="start" font-weight="bold" font-style="normal" fill="#262626">(a) Gulistan station dispatcher workstation: trains in the station area</text>
+<rect x="20" y="40" width="960" height="27" rx="0" fill="#E7E9EE" stroke="none" stroke-width="1.2" fill-opacity="1"/>
+<text x="26" y="59.0" font-size="15.4" text-anchor="start" font-weight="bold" font-style="normal" fill="#404040">No.</text>
+<text x="116" y="59.0" font-size="15.4" text-anchor="start" font-weight="bold" font-style="normal" fill="#404040">Category</text>
+<text x="246" y="59.0" font-size="15.4" text-anchor="start" font-weight="bold" font-style="normal" fill="#404040">Track</text>
+<text x="306" y="59.0" font-size="15.4" text-anchor="start" font-weight="bold" font-style="normal" fill="#404040">Movement</text>
+<text x="516" y="59.0" font-size="15.4" text-anchor="start" font-weight="bold" font-style="normal" fill="#404040">Distance</text>
+<text x="606" y="59.0" font-size="15.4" text-anchor="start" font-weight="bold" font-style="normal" fill="#404040">km/h</text>
+<text x="666" y="59.0" font-size="15.4" text-anchor="start" font-weight="bold" font-style="normal" fill="#404040">Rail code</text>
+<text x="776" y="59.0" font-size="15.4" text-anchor="start" font-weight="bold" font-style="normal" fill="#404040">Radio code</text>
+<text x="886" y="59.0" font-size="15.4" text-anchor="start" font-weight="bold" font-style="normal" fill="#404040">Arrives</text>
+<line x1="20.0" y1="67.0" x2="980.0" y2="67.0" stroke="#D9D9D9" stroke-width="0.8" stroke-linecap="butt"/>
+<text x="26" y="86.0" font-size="15.4" text-anchor="start" font-weight="bold" font-style="normal" fill="#262626">UZT 008</text>
+<rect x="116" y="75" width="11" height="11" rx="1.5" fill="#7BD67B" stroke="#7F7F7F" stroke-width="0.6" fill-opacity="1"/>
+<text x="133" y="86.0" font-size="15.4" text-anchor="start" font-weight="normal" font-style="normal" fill="#262626">Suburban</text>
+<text x="246" y="86.0" font-size="15.4" text-anchor="start" font-weight="normal" font-style="normal" fill="#262626">II</text>
+<text x="306" y="86.0" font-size="15.4" text-anchor="start" font-weight="normal" font-style="normal" fill="#262626">standing on track 4</text>
+<text x="516" y="86.0" font-size="15.4" text-anchor="start" font-weight="normal" font-style="normal" fill="#262626">0.1 km</text>
+<text x="606" y="86.0" font-size="15.4" text-anchor="start" font-weight="normal" font-style="normal" fill="#262626">0</text>
+<circle cx="672" cy="80" r="6" fill="#00A651"/>
+<text x="684" y="86.0" font-size="15.4" text-anchor="start" font-weight="normal" font-style="normal" fill="#262626">G</text>
+<circle cx="782" cy="80" r="6" fill="#00A651"/>
+<text x="794" y="86.0" font-size="15.4" text-anchor="start" font-weight="normal" font-style="normal" fill="#262626">G</text>
+<text x="886" y="86.0" font-size="15.4" text-anchor="start" font-weight="normal" font-style="normal" fill="#262626">—</text>
+<line x1="20.0" y1="94.0" x2="980.0" y2="94.0" stroke="#D9D9D9" stroke-width="0.8" stroke-linecap="butt"/>
+<text x="26" y="113.0" font-size="15.4" text-anchor="start" font-weight="bold" font-style="normal" fill="#262626">UZT 013</text>
+<rect x="116" y="102" width="11" height="11" rx="1.5" fill="#5BC8F0" stroke="#7F7F7F" stroke-width="0.6" fill-opacity="1"/>
+<text x="133" y="113.0" font-size="15.4" text-anchor="start" font-weight="normal" font-style="normal" fill="#262626">High-speed</text>
+<text x="246" y="113.0" font-size="15.4" text-anchor="start" font-weight="normal" font-style="normal" fill="#262626">I</text>
+<text x="306" y="113.0" font-size="15.4" text-anchor="start" font-weight="normal" font-style="normal" fill="#262626">stopped on the stretch</text>
+<text x="516" y="113.0" font-size="15.4" text-anchor="start" font-weight="normal" font-style="normal" fill="#262626">1.4 km</text>
+<text x="606" y="113.0" font-size="15.4" text-anchor="start" font-weight="normal" font-style="normal" fill="#262626">0</text>
+<path d="M672,101 A6,6 0 0 0 672,113 Z" fill="#E02020"/><path d="M672,101 A6,6 0 0 1 672,113 Z" fill="#FFC000"/>
+<text x="684" y="113.0" font-size="15.4" text-anchor="start" font-weight="normal" font-style="normal" fill="#262626">RY</text>
+<path d="M782,101 A6,6 0 0 0 782,113 Z" fill="#E02020"/><path d="M782,101 A6,6 0 0 1 782,113 Z" fill="#FFC000"/>
+<text x="794" y="113.0" font-size="15.4" text-anchor="start" font-weight="normal" font-style="normal" fill="#262626">RY</text>
+<text x="886" y="113.0" font-size="15.4" text-anchor="start" font-weight="normal" font-style="normal" fill="#262626">—</text>
+<rect x="20" y="121" width="960" height="27" rx="0" fill="#FDE9E9" stroke="none" stroke-width="1.2" fill-opacity="1"/>
+<line x1="20.0" y1="121.0" x2="980.0" y2="121.0" stroke="#D9D9D9" stroke-width="0.8" stroke-linecap="butt"/>
+<text x="26" y="140.0" font-size="15.4" text-anchor="start" font-weight="bold" font-style="normal" fill="#262626">UZT 011</text>
+<rect x="116" y="129" width="11" height="11" rx="1.5" fill="#C49A6C" stroke="#7F7F7F" stroke-width="0.6" fill-opacity="1"/>
+<text x="133" y="140.0" font-size="15.4" text-anchor="start" font-weight="normal" font-style="normal" fill="#262626">Freight</text>
+<text x="246" y="140.0" font-size="15.4" text-anchor="start" font-weight="normal" font-style="normal" fill="#262626">I</text>
+<text x="306" y="140.0" font-size="15.4" text-anchor="start" font-weight="normal" font-style="normal" fill="#262626">passed</text>
+<text x="516" y="140.0" font-size="15.4" text-anchor="start" font-weight="normal" font-style="normal" fill="#262626">2.1 km</text>
+<text x="606" y="140.0" font-size="15.4" text-anchor="start" font-weight="normal" font-style="normal" fill="#262626">90</text>
+<text x="666" y="140.0" font-size="15.4" text-anchor="start" font-weight="bold" font-style="normal" fill="#C00000">no code</text>
+<circle cx="782" cy="134" r="6" fill="#00A651"/>
+<text x="794" y="140.0" font-size="15.4" text-anchor="start" font-weight="normal" font-style="normal" fill="#262626">G</text>
+<text x="886" y="140.0" font-size="15.4" text-anchor="start" font-weight="normal" font-style="normal" fill="#262626">—</text>
+<line x1="20.0" y1="148.0" x2="980.0" y2="148.0" stroke="#D9D9D9" stroke-width="0.8" stroke-linecap="butt"/>
+<text x="26" y="167.0" font-size="15.4" text-anchor="start" font-weight="bold" font-style="normal" fill="#262626">UZT 012</text>
+<rect x="116" y="156" width="11" height="11" rx="1.5" fill="#C49A6C" stroke="#7F7F7F" stroke-width="0.6" fill-opacity="1"/>
+<text x="133" y="167.0" font-size="15.4" text-anchor="start" font-weight="normal" font-style="normal" fill="#262626">Freight</text>
+<text x="246" y="167.0" font-size="15.4" text-anchor="start" font-weight="normal" font-style="normal" fill="#262626">II</text>
+<text x="306" y="167.0" font-size="15.4" text-anchor="start" font-weight="normal" font-style="normal" fill="#262626">passing through</text>
+<text x="516" y="167.0" font-size="15.4" text-anchor="start" font-weight="normal" font-style="normal" fill="#262626">6.6 km</text>
+<text x="606" y="167.0" font-size="15.4" text-anchor="start" font-weight="normal" font-style="normal" fill="#262626">90</text>
+<circle cx="672" cy="161" r="6" fill="#00A651"/>
+<text x="684" y="167.0" font-size="15.4" text-anchor="start" font-weight="normal" font-style="normal" fill="#262626">G</text>
+<circle cx="782" cy="161" r="6" fill="#00A651"/>
+<text x="794" y="167.0" font-size="15.4" text-anchor="start" font-weight="normal" font-style="normal" fill="#262626">G</text>
+<text x="886" y="167.0" font-size="15.4" text-anchor="start" font-weight="normal" font-style="normal" fill="#262626">in 5 min</text>
+<rect x="20" y="40" width="960" height="135" rx="0" fill="none" stroke="#A6A6A6" stroke-width="1" fill-opacity="1"/>
+<text x="20" y="217.0" font-size="15.4" text-anchor="start" font-weight="bold" font-style="normal" fill="#262626">(b) Line-wide train table (first 11 trains)</text>
+<rect x="20" y="229" width="960" height="27" rx="0" fill="#E7E9EE" stroke="none" stroke-width="1.2" fill-opacity="1"/>
+<text x="26" y="248.0" font-size="15.4" text-anchor="start" font-weight="bold" font-style="normal" fill="#404040">No.</text>
+<text x="116" y="248.0" font-size="15.4" text-anchor="start" font-weight="bold" font-style="normal" fill="#404040">Category</text>
+<text x="246" y="248.0" font-size="15.4" text-anchor="start" font-weight="bold" font-style="normal" fill="#404040">Track</text>
+<text x="306" y="248.0" font-size="15.4" text-anchor="start" font-weight="bold" font-style="normal" fill="#404040">Km</text>
+<text x="376" y="248.0" font-size="15.4" text-anchor="start" font-weight="bold" font-style="normal" fill="#404040">Between stations</text>
+<text x="626" y="248.0" font-size="15.4" text-anchor="start" font-weight="bold" font-style="normal" fill="#404040">km/h</text>
+<text x="686" y="248.0" font-size="15.4" text-anchor="start" font-weight="bold" font-style="normal" fill="#404040">Rail code</text>
+<text x="796" y="248.0" font-size="15.4" text-anchor="start" font-weight="bold" font-style="normal" fill="#404040">Radio code</text>
+<text x="906" y="248.0" font-size="15.4" text-anchor="start" font-weight="bold" font-style="normal" fill="#404040">BS</text>
+<line x1="20.0" y1="256.0" x2="980.0" y2="256.0" stroke="#D9D9D9" stroke-width="0.8" stroke-linecap="butt"/>
+<text x="26" y="275.0" font-size="15.4" text-anchor="start" font-weight="bold" font-style="normal" fill="#262626">UZT 009</text>
+<rect x="116" y="264" width="11" height="11" rx="1.5" fill="#7BD67B" stroke="#7F7F7F" stroke-width="0.6" fill-opacity="1"/>
+<text x="133" y="275.0" font-size="15.4" text-anchor="start" font-weight="normal" font-style="normal" fill="#262626">Suburban</text>
+<text x="246" y="275.0" font-size="15.4" text-anchor="start" font-weight="normal" font-style="normal" fill="#262626">I</text>
+<text x="306" y="275.0" font-size="15.4" text-anchor="start" font-weight="normal" font-style="normal" fill="#262626">18.1</text>
+<text x="376" y="275.0" font-size="15.4" text-anchor="start" font-weight="normal" font-style="normal" fill="#262626">at Urtaaul station</text>
+<text x="626" y="275.0" font-size="15.4" text-anchor="start" font-weight="normal" font-style="normal" fill="#262626">42</text>
+<circle cx="692" cy="269" r="6" fill="#00A651"/>
+<text x="704" y="275.0" font-size="15.4" text-anchor="start" font-weight="normal" font-style="normal" fill="#262626">G</text>
+<circle cx="802" cy="269" r="6" fill="#00A651"/>
+<text x="814" y="275.0" font-size="15.4" text-anchor="start" font-weight="normal" font-style="normal" fill="#262626">G</text>
+<text x="906" y="275.0" font-size="15.4" text-anchor="start" font-weight="normal" font-style="normal" fill="#262626">BS5</text>
+<line x1="20.0" y1="283.0" x2="980.0" y2="283.0" stroke="#D9D9D9" stroke-width="0.8" stroke-linecap="butt"/>
+<text x="26" y="302.0" font-size="15.4" text-anchor="start" font-weight="bold" font-style="normal" fill="#262626">UZT 001</text>
+<rect x="116" y="291" width="11" height="11" rx="1.5" fill="#C49A6C" stroke="#7F7F7F" stroke-width="0.6" fill-opacity="1"/>
+<text x="133" y="302.0" font-size="15.4" text-anchor="start" font-weight="normal" font-style="normal" fill="#262626">Freight</text>
+<text x="246" y="302.0" font-size="15.4" text-anchor="start" font-weight="normal" font-style="normal" fill="#262626">I</text>
+<text x="306" y="302.0" font-size="15.4" text-anchor="start" font-weight="normal" font-style="normal" fill="#262626">22.3</text>
+<text x="376" y="302.0" font-size="15.4" text-anchor="start" font-weight="normal" font-style="normal" fill="#262626">at Uzbekistan station</text>
+<text x="626" y="302.0" font-size="15.4" text-anchor="start" font-weight="normal" font-style="normal" fill="#262626">16</text>
+<circle cx="692" cy="296" r="6" fill="#00A651"/>
+<text x="704" y="302.0" font-size="15.4" text-anchor="start" font-weight="normal" font-style="normal" fill="#262626">G</text>
+<circle cx="802" cy="296" r="6" fill="#00A651"/>
+<text x="814" y="302.0" font-size="15.4" text-anchor="start" font-weight="normal" font-style="normal" fill="#262626">G</text>
+<text x="906" y="302.0" font-size="15.4" text-anchor="start" font-weight="normal" font-style="normal" fill="#262626">BS6</text>
+<line x1="20.0" y1="310.0" x2="980.0" y2="310.0" stroke="#D9D9D9" stroke-width="0.8" stroke-linecap="butt"/>
+<text x="26" y="329.0" font-size="15.4" text-anchor="start" font-weight="bold" font-style="normal" fill="#262626">UZT 005</text>
+<rect x="116" y="318" width="11" height="11" rx="1.5" fill="#C49A6C" stroke="#7F7F7F" stroke-width="0.6" fill-opacity="1"/>
+<text x="133" y="329.0" font-size="15.4" text-anchor="start" font-weight="normal" font-style="normal" fill="#262626">Freight</text>
+<text x="246" y="329.0" font-size="15.4" text-anchor="start" font-weight="normal" font-style="normal" fill="#262626">I</text>
+<text x="306" y="329.0" font-size="15.4" text-anchor="start" font-weight="normal" font-style="normal" fill="#262626">53.8</text>
+<text x="376" y="329.0" font-size="15.4" text-anchor="start" font-weight="normal" font-style="normal" fill="#262626">at Almazar station</text>
+<text x="626" y="329.0" font-size="15.4" text-anchor="start" font-weight="normal" font-style="normal" fill="#262626">90</text>
+<circle cx="692" cy="323" r="6" fill="#00A651"/>
+<text x="704" y="329.0" font-size="15.4" text-anchor="start" font-weight="normal" font-style="normal" fill="#262626">G</text>
+<circle cx="802" cy="323" r="6" fill="#00A651"/>
+<text x="814" y="329.0" font-size="15.4" text-anchor="start" font-weight="normal" font-style="normal" fill="#262626">G</text>
+<text x="906" y="329.0" font-size="15.4" text-anchor="start" font-weight="normal" font-style="normal" fill="#262626">BS12</text>
+<line x1="20.0" y1="337.0" x2="980.0" y2="337.0" stroke="#D9D9D9" stroke-width="0.8" stroke-linecap="butt"/>
+<text x="26" y="356.0" font-size="15.4" text-anchor="start" font-weight="bold" font-style="normal" fill="#262626">UZT 007</text>
+<rect x="116" y="345" width="11" height="11" rx="1.5" fill="#E7E9EE" stroke="#7F7F7F" stroke-width="0.6" fill-opacity="1"/>
+<text x="133" y="356.0" font-size="15.4" text-anchor="start" font-weight="normal" font-style="normal" fill="#262626">Passenger</text>
+<text x="246" y="356.0" font-size="15.4" text-anchor="start" font-weight="normal" font-style="normal" fill="#262626">I</text>
+<text x="306" y="356.0" font-size="15.4" text-anchor="start" font-weight="normal" font-style="normal" fill="#262626">63.2</text>
+<text x="376" y="356.0" font-size="15.4" text-anchor="start" font-weight="normal" font-style="normal" fill="#262626">at Chinaz station</text>
+<text x="626" y="356.0" font-size="15.4" text-anchor="start" font-weight="normal" font-style="normal" fill="#262626">66</text>
+<circle cx="692" cy="350" r="6" fill="#00A651"/>
+<text x="704" y="356.0" font-size="15.4" text-anchor="start" font-weight="normal" font-style="normal" fill="#262626">G</text>
+<circle cx="802" cy="350" r="6" fill="#00A651"/>
+<text x="814" y="356.0" font-size="15.4" text-anchor="start" font-weight="normal" font-style="normal" fill="#262626">G</text>
+<text x="906" y="356.0" font-size="15.4" text-anchor="start" font-weight="normal" font-style="normal" fill="#262626">BS14</text>
+<line x1="20.0" y1="364.0" x2="980.0" y2="364.0" stroke="#D9D9D9" stroke-width="0.8" stroke-linecap="butt"/>
+<text x="26" y="383.0" font-size="15.4" text-anchor="start" font-weight="bold" font-style="normal" fill="#262626">UZT 015</text>
+<rect x="116" y="372" width="11" height="11" rx="1.5" fill="#7BD67B" stroke="#7F7F7F" stroke-width="0.6" fill-opacity="1"/>
+<text x="133" y="383.0" font-size="15.4" text-anchor="start" font-weight="normal" font-style="normal" fill="#262626">Suburban</text>
+<text x="246" y="383.0" font-size="15.4" text-anchor="start" font-weight="normal" font-style="normal" fill="#262626">I</text>
+<text x="306" y="383.0" font-size="15.4" text-anchor="start" font-weight="normal" font-style="normal" fill="#262626">74.8</text>
+<text x="376" y="383.0" font-size="15.4" text-anchor="start" font-weight="normal" font-style="normal" fill="#262626">Mekhnat – Ref depot</text>
+<text x="626" y="383.0" font-size="15.4" text-anchor="start" font-weight="normal" font-style="normal" fill="#262626">120</text>
+<circle cx="692" cy="377" r="6" fill="#00A651"/>
+<text x="704" y="383.0" font-size="15.4" text-anchor="start" font-weight="normal" font-style="normal" fill="#262626">G</text>
+<circle cx="802" cy="377" r="6" fill="#00A651"/>
+<text x="814" y="383.0" font-size="15.4" text-anchor="start" font-weight="normal" font-style="normal" fill="#262626">G</text>
+<text x="906" y="383.0" font-size="15.4" text-anchor="start" font-weight="normal" font-style="normal" fill="#262626">BS16</text>
+<rect x="20" y="391" width="960" height="27" rx="0" fill="#FDE9E9" stroke="none" stroke-width="1.2" fill-opacity="1"/>
+<line x1="20.0" y1="391.0" x2="980.0" y2="391.0" stroke="#D9D9D9" stroke-width="0.8" stroke-linecap="butt"/>
+<text x="26" y="410.0" font-size="15.4" text-anchor="start" font-weight="bold" font-style="normal" fill="#262626">UZT 011</text>
+<rect x="116" y="399" width="11" height="11" rx="1.5" fill="#C49A6C" stroke="#7F7F7F" stroke-width="0.6" fill-opacity="1"/>
+<text x="133" y="410.0" font-size="15.4" text-anchor="start" font-weight="normal" font-style="normal" fill="#262626">Freight</text>
+<text x="246" y="410.0" font-size="15.4" text-anchor="start" font-weight="normal" font-style="normal" fill="#262626">I</text>
+<text x="306" y="410.0" font-size="15.4" text-anchor="start" font-weight="normal" font-style="normal" fill="#262626">119.6</text>
+<text x="376" y="410.0" font-size="15.4" text-anchor="start" font-weight="normal" font-style="normal" fill="#262626">Ulgurji – Gulistan</text>
+<text x="626" y="410.0" font-size="15.4" text-anchor="start" font-weight="normal" font-style="normal" fill="#262626">90</text>
+<text x="686" y="410.0" font-size="15.4" text-anchor="start" font-weight="bold" font-style="normal" fill="#C00000">no code</text>
+<circle cx="802" cy="404" r="6" fill="#00A651"/>
+<text x="814" y="410.0" font-size="15.4" text-anchor="start" font-weight="normal" font-style="normal" fill="#262626">G</text>
+<text x="906" y="410.0" font-size="15.4" text-anchor="start" font-weight="normal" font-style="normal" fill="#262626">BS23</text>
+<line x1="20.0" y1="418.0" x2="980.0" y2="418.0" stroke="#D9D9D9" stroke-width="0.8" stroke-linecap="butt"/>
+<text x="26" y="437.0" font-size="15.4" text-anchor="start" font-weight="bold" font-style="normal" fill="#262626">UZT 013</text>
+<rect x="116" y="426" width="11" height="11" rx="1.5" fill="#5BC8F0" stroke="#7F7F7F" stroke-width="0.6" fill-opacity="1"/>
+<text x="133" y="437.0" font-size="15.4" text-anchor="start" font-weight="normal" font-style="normal" fill="#262626">High-speed</text>
+<text x="246" y="437.0" font-size="15.4" text-anchor="start" font-weight="normal" font-style="normal" fill="#262626">I</text>
+<text x="306" y="437.0" font-size="15.4" text-anchor="start" font-weight="normal" font-style="normal" fill="#262626">123.1</text>
+<text x="376" y="437.0" font-size="15.4" text-anchor="start" font-weight="normal" font-style="normal" fill="#262626">Gulistan – Bayaut</text>
+<text x="626" y="437.0" font-size="15.4" text-anchor="start" font-weight="normal" font-style="normal" fill="#262626">0</text>
+<path d="M692,425 A6,6 0 0 0 692,437 Z" fill="#E02020"/><path d="M692,425 A6,6 0 0 1 692,437 Z" fill="#FFC000"/>
+<text x="704" y="437.0" font-size="15.4" text-anchor="start" font-weight="normal" font-style="normal" fill="#262626">RY</text>
+<path d="M802,425 A6,6 0 0 0 802,437 Z" fill="#E02020"/><path d="M802,425 A6,6 0 0 1 802,437 Z" fill="#FFC000"/>
+<text x="814" y="437.0" font-size="15.4" text-anchor="start" font-weight="normal" font-style="normal" fill="#262626">RY</text>
+<text x="906" y="437.0" font-size="15.4" text-anchor="start" font-weight="normal" font-style="normal" fill="#262626">BS23</text>
+<line x1="20.0" y1="445.0" x2="980.0" y2="445.0" stroke="#D9D9D9" stroke-width="0.8" stroke-linecap="butt"/>
+<text x="26" y="464.0" font-size="15.4" text-anchor="start" font-weight="bold" font-style="normal" fill="#262626">UZT 017</text>
+<rect x="116" y="453" width="11" height="11" rx="1.5" fill="#C49A6C" stroke="#7F7F7F" stroke-width="0.6" fill-opacity="1"/>
+<text x="133" y="464.0" font-size="15.4" text-anchor="start" font-weight="normal" font-style="normal" fill="#262626">Freight</text>
+<text x="246" y="464.0" font-size="15.4" text-anchor="start" font-weight="normal" font-style="normal" fill="#262626">I</text>
+<text x="306" y="464.0" font-size="15.4" text-anchor="start" font-weight="normal" font-style="normal" fill="#262626">186.1</text>
+<text x="376" y="464.0" font-size="15.4" text-anchor="start" font-weight="normal" font-style="normal" fill="#262626">Dashtabad – Passing loop 6</text>
+<text x="626" y="464.0" font-size="15.4" text-anchor="start" font-weight="normal" font-style="normal" fill="#262626">90</text>
+<circle cx="692" cy="458" r="6" fill="#00A651"/>
+<text x="704" y="464.0" font-size="15.4" text-anchor="start" font-weight="normal" font-style="normal" fill="#262626">G</text>
+<circle cx="802" cy="458" r="6" fill="#00A651"/>
+<text x="814" y="464.0" font-size="15.4" text-anchor="start" font-weight="normal" font-style="normal" fill="#262626">G</text>
+<text x="906" y="464.0" font-size="15.4" text-anchor="start" font-weight="normal" font-style="normal" fill="#262626">BS35</text>
+<line x1="20.0" y1="472.0" x2="980.0" y2="472.0" stroke="#D9D9D9" stroke-width="0.8" stroke-linecap="butt"/>
+<text x="26" y="491.0" font-size="15.4" text-anchor="start" font-weight="bold" font-style="normal" fill="#262626">UZT 020</text>
+<rect x="116" y="480" width="11" height="11" rx="1.5" fill="#C49A6C" stroke="#7F7F7F" stroke-width="0.6" fill-opacity="1"/>
+<text x="133" y="491.0" font-size="15.4" text-anchor="start" font-weight="normal" font-style="normal" fill="#262626">Freight</text>
+<text x="246" y="491.0" font-size="15.4" text-anchor="start" font-weight="normal" font-style="normal" fill="#262626">II</text>
+<text x="306" y="491.0" font-size="15.4" text-anchor="start" font-weight="normal" font-style="normal" fill="#262626">15.1</text>
+<text x="376" y="491.0" font-size="15.4" text-anchor="start" font-weight="normal" font-style="normal" fill="#262626">Erkin – Zangiata</text>
+<text x="626" y="491.0" font-size="15.4" text-anchor="start" font-weight="normal" font-style="normal" fill="#262626">90</text>
+<circle cx="692" cy="485" r="6" fill="#00A651"/>
+<text x="704" y="491.0" font-size="15.4" text-anchor="start" font-weight="normal" font-style="normal" fill="#262626">G</text>
+<circle cx="802" cy="485" r="6" fill="#00A651"/>
+<text x="814" y="491.0" font-size="15.4" text-anchor="start" font-weight="normal" font-style="normal" fill="#262626">G</text>
+<text x="906" y="491.0" font-size="15.4" text-anchor="start" font-weight="normal" font-style="normal" fill="#262626">BS4</text>
+<line x1="20.0" y1="499.0" x2="980.0" y2="499.0" stroke="#D9D9D9" stroke-width="0.8" stroke-linecap="butt"/>
+<text x="26" y="518.0" font-size="15.4" text-anchor="start" font-weight="bold" font-style="normal" fill="#262626">UZT 018</text>
+<rect x="116" y="507" width="11" height="11" rx="1.5" fill="#7BD67B" stroke="#7F7F7F" stroke-width="0.6" fill-opacity="1"/>
+<text x="133" y="518.0" font-size="15.4" text-anchor="start" font-weight="normal" font-style="normal" fill="#262626">Suburban</text>
+<text x="246" y="518.0" font-size="15.4" text-anchor="start" font-weight="normal" font-style="normal" fill="#262626">II</text>
+<text x="306" y="518.0" font-size="15.4" text-anchor="start" font-weight="normal" font-style="normal" fill="#262626">23.0</text>
+<text x="376" y="518.0" font-size="15.4" text-anchor="start" font-weight="normal" font-style="normal" fill="#262626">at Uzbekistan station</text>
+<text x="626" y="518.0" font-size="15.4" text-anchor="start" font-weight="normal" font-style="normal" fill="#262626">45</text>
+<circle cx="692" cy="512" r="6" fill="#00A651"/>
+<text x="704" y="518.0" font-size="15.4" text-anchor="start" font-weight="normal" font-style="normal" fill="#262626">G</text>
+<circle cx="802" cy="512" r="6" fill="#00A651"/>
+<text x="814" y="518.0" font-size="15.4" text-anchor="start" font-weight="normal" font-style="normal" fill="#262626">G</text>
+<text x="906" y="518.0" font-size="15.4" text-anchor="start" font-weight="normal" font-style="normal" fill="#262626">BS6</text>
+<line x1="20.0" y1="526.0" x2="980.0" y2="526.0" stroke="#D9D9D9" stroke-width="0.8" stroke-linecap="butt"/>
+<text x="26" y="545.0" font-size="15.4" text-anchor="start" font-weight="bold" font-style="normal" fill="#262626">UZT 016</text>
+<rect x="116" y="534" width="11" height="11" rx="1.5" fill="#C49A6C" stroke="#7F7F7F" stroke-width="0.6" fill-opacity="1"/>
+<text x="133" y="545.0" font-size="15.4" text-anchor="start" font-weight="normal" font-style="normal" fill="#262626">Freight</text>
+<text x="246" y="545.0" font-size="15.4" text-anchor="start" font-weight="normal" font-style="normal" fill="#262626">II</text>
+<text x="306" y="545.0" font-size="15.4" text-anchor="start" font-weight="normal" font-style="normal" fill="#262626">62.9</text>
+<text x="376" y="545.0" font-size="15.4" text-anchor="start" font-weight="normal" font-style="normal" fill="#262626">Boboyorov – Chinaz</text>
+<text x="626" y="545.0" font-size="15.4" text-anchor="start" font-weight="normal" font-style="normal" fill="#262626">61</text>
+<circle cx="692" cy="539" r="6" fill="#FFC000"/>
+<text x="704" y="545.0" font-size="15.4" text-anchor="start" font-weight="normal" font-style="normal" fill="#262626">Y</text>
+<circle cx="802" cy="539" r="6" fill="#FFC000"/>
+<text x="814" y="545.0" font-size="15.4" text-anchor="start" font-weight="normal" font-style="normal" fill="#262626">Y</text>
+<text x="906" y="545.0" font-size="15.4" text-anchor="start" font-weight="normal" font-style="normal" fill="#262626">BS14</text>
+<rect x="20" y="229" width="960" height="324" rx="0" fill="none" stroke="#A6A6A6" stroke-width="1" fill-opacity="1"/>
+</svg>

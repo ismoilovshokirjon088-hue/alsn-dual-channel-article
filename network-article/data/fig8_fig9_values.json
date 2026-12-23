@@ -1,0 +1,127 @@
+{
+ "fig8": [
+  {
+   "system": "GSM-R",
+   "event": "handover (informative)",
+   "duration_s": 0.3,
+   "max_missed_K2_KPTSh5": 1,
+   "max_missed_K2_KPTSh7": 1
+  },
+  {
+   "system": "GSM-R",
+   "event": "interference period, 95 %",
+   "duration_s": 0.8,
+   "max_missed_K2_KPTSh5": 1,
+   "max_missed_K2_KPTSh7": 1
+  },
+  {
+   "system": "GSM-R",
+   "event": "interference period, 99 %",
+   "duration_s": 1.0,
+   "max_missed_K2_KPTSh5": 1,
+   "max_missed_K2_KPTSh7": 1
+  },
+  {
+   "system": "GSM-R",
+   "event": "connection re-establishment, 95 %",
+   "duration_s": 8.5,
+   "max_missed_K2_KPTSh5": 6,
+   "max_missed_K2_KPTSh7": 5
+  },
+  {
+   "system": "GSM-R",
+   "event": "connection re-establishment, max",
+   "duration_s": 10.0,
+   "max_missed_K2_KPTSh5": 7,
+   "max_missed_K2_KPTSh7": 6
+  },
+  {
+   "system": "LTE-R",
+   "event": "standby-path switch (C2, C3)",
+   "duration_s": 0.01,
+   "max_missed_K2_KPTSh5": 1,
+   "max_missed_K2_KPTSh7": 1
+  },
+  {
+   "system": "LTE-R",
+   "event": "handover blackout (C0)",
+   "duration_s": 0.1,
+   "max_missed_K2_KPTSh5": 1,
+   "max_missed_K2_KPTSh7": 1
+  },
+  {
+   "system": "LTE-R",
+   "event": "radio-link failure: T310 + re-establishment",
+   "duration_s": 1.5,
+   "max_missed_K2_KPTSh5": 1,
+   "max_missed_K2_KPTSh7": 1
+  },
+  {
+   "system": "Fibre",
+   "event": "one cable cut in one span",
+   "duration_s": null
+  }
+ ],
+ "fig9": [
+  {
+   "scenario": "rail code lost at the cab (D1 sends, D2 receives none)",
+   "system": "GSM-R",
+   "detect_s_KPTSh5": 2.1,
+   "detect_s_KPTSh7": 2.36
+  },
+  {
+   "scenario": "rail code lost at the cab (D1 sends, D2 receives none)",
+   "system": "LTE-R",
+   "detect_s_KPTSh5": 1.755,
+   "detect_s_KPTSh7": 2.015
+  },
+  {
+   "scenario": "rail code lost at the cab (D1 sends, D2 receives none)",
+   "system": "FRMCS",
+   "detect_s_KPTSh5": 1.7,
+   "detect_s_KPTSh7": 1.96
+  },
+  {
+   "scenario": "rail code lost at the cab (D1 sends, D2 receives none)",
+   "system": "DMR",
+   "detect_s_KPTSh5": 1.81,
+   "detect_s_KPTSh7": 2.07
+  },
+  {
+   "scenario": "wrong code at the cab (D2 code differs from D1)",
+   "system": "GSM-R",
+   "detect_s_KPTSh5": 2.1,
+   "detect_s_KPTSh7": 2.36
+  },
+  {
+   "scenario": "wrong code at the cab (D2 code differs from D1)",
+   "system": "LTE-R",
+   "detect_s_KPTSh5": 1.755,
+   "detect_s_KPTSh7": 2.015
+  },
+  {
+   "scenario": "wrong code at the cab (D2 code differs from D1)",
+   "system": "FRMCS",
+   "detect_s_KPTSh5": 1.7,
+   "detect_s_KPTSh7": 1.96
+  },
+  {
+   "scenario": "wrong code at the cab (D2 code differs from D1)",
+   "system": "DMR",
+   "detect_s_KPTSh5": 1.81,
+   "detect_s_KPTSh7": 2.07
+  },
+  {
+   "scenario": "transmitter output lost (D1 measures no code)",
+   "system": "fibre only",
+   "detect_s_KPTSh5": 1.6,
+   "detect_s_KPTSh7": 1.86
+  },
+  {
+   "scenario": "D1 report missing (cable cut in its span)",
+   "system": "fibre only",
+   "detect_s_KPTSh5": 1.6,
+   "detect_s_KPTSh7": 1.86
+  }
+ ]
+}
