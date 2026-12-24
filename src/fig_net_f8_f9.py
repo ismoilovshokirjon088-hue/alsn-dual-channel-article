@@ -14,6 +14,8 @@ Fig. 9: detection time per fault = one code cycle to decode + radio uplink bound
   (GSM-R 0.5 s; LTE-R C0 rho 0.7 p99 0.155 s from the model samples; FRMCS 0.1 s; DMR 0.21 s).
   Processing terms (D1, fibre, server, decoder) are not included: no source gives them.
 Python + matplotlib, no MATLAB. Usage: python3 fig_net_f8_f9.py"""
+from decimal import Decimal, ROUND_HALF_UP
+r2 = lambda x: str(Decimal(str(round(x, 6))).quantize(Decimal("0.01"), ROUND_HALF_UP))
 import json
 import math
 import numpy as np
@@ -115,7 +117,7 @@ for name, uses_radio in scen:
             ax.barh(pos, r, left=TC5, height=0.7, color=c)
         tot = TC5 + r
         ax.plot([TC7 + r], [pos], marker="|", ms=9, mew=1.6, color="#262626")
-        ax.text(TC7 + r + 0.05, pos, f"{tot:.2f} s  (KPTSh-7: {TC7 + r:.2f} s)", va="center", fontsize=8.5)
+        ax.text(TC7 + r + 0.05, pos, f"{r2(tot)} s  (KPTSh-7: {r2(TC7 + r)} s)", va="center", fontsize=8.5)
         yy.append(pos)
         labels.append(g if uses_radio else "no radio leg")
         out9.append({"scenario": name.replace("\n", " "), "system": g, "detect_s_KPTSh5": round(tot, 3),

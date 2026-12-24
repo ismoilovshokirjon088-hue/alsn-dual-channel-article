@@ -39,8 +39,30 @@ def small_train(xc, ry, left, sc=0.62):
     return g, tx + sg * ax * sc, ry + rt * sc
 
 
+LAMPC = {"G": "#00A651", "Y": "#FFC000", "R": "#C00000", None: "#BFBFBF"}
+
+
+def signal(x, ytrack, up, face_left, aspect=None, name=""):
+    """Two-lamp light signal at a block joint: post from the track side, head away from the post."""
+    sg = -1 if up else 1
+    y0 = ytrack + sg * 9
+    y1 = ytrack + sg * (30 if up else 21)
+    out = [line(x, y0, x, y1, sw=1.6)]
+    d = -1 if face_left else 1
+    hx = x + d * 4
+    out.append(rect(min(hx, hx + d * 30), y1 - 7, 30, 14, fill="#262626", stroke="#262626", sw=1, rx=7))
+    for i in range(2):
+        cx = hx + d * (8 + i * 14)
+        col = LAMPC[aspect] if (aspect and i == 0) else "#7F7F7F"
+        out.append(f'<circle cx="{cx:.1f}" cy="{y1}" r="4.6" fill="{col}"/>')
+    if name:
+        tx = x - d * 4
+        out.append(text(tx, y1 + 5, name, size=S, anchor="end" if face_left else "start", color="#404040"))
+    return "\n".join(out)
+
+
 def fig2():
-    F = Fig(1000, 600)
+    F = Fig(1000, 640)
     # ---- fibre ring and base stations
     for y, lab in ((yA, "cable A"), (yB, "cable B")):
         F.add(line(sx(K0), y, sx(K1), y, color=P1, sw=2.6))
@@ -88,6 +110,20 @@ def fig2():
             F.add(kptsh(x, yII + 34))
             F.add(line(x, yII + 64, x, yB, color=P1, sw=1.8))
             F.add(poly([(x, yII + 29), (x, yII + 12), (sx(k) - 5, yII)], sw=1.4))
+    # ---- light signals per PTE (demonstrator positions): track I faces trains towards Tashkent, track II towards Jizzakh
+    ASP = {("1", 118.298): "Y", ("2", 125.075): "G"}
+    for sgl in D["sig"]:
+        k = sgl["km"]
+        if not (K0 + 0.2 < k < K1 - 0.2):
+            continue
+        if sgl["kind"] == "exit" and sgl["name"] not in ("НI", "ЧII"):
+            continue
+        tr = str(sgl["tr"])
+        nm = {"НI": "N1", "ЧII": "Ch2", "Н": "N", "Ч": "Ch"}.get(sgl["name"], sgl["name"])
+        if tr == "1":
+            F.add(signal(sx(k), yI, up=True, face_left=True, aspect=ASP.get((tr, round(k, 3)))))
+        else:
+            F.add(signal(sx(k), yII, up=False, face_left=False, aspect=ASP.get((tr, round(k, 3)))))
     # ---- train on track I: both codes agree (Y = Y)
     g, ax, rt = small_train(sx(119.3), yI, left=True)
     F.add(g)
@@ -118,7 +154,9 @@ def fig2():
     rows = [[("line", DARK, None, "track"), ("joint", DARK, None, "insulated joint (block boundary)"),
              ("cab", None, None, "KPTSh-5/7 with trackside sensor D1")],
             [("line", P1, None, "fibre ring, cables A and B"), ("line", P2, "8,5", "radio link to onboard sensor D2"),
-             ("line", OK, None, "server to dispatcher")]]
+             ("line", OK, None, "server to dispatcher")],
+            [("sig", None, None, "light signal (lit lamp: aspect ahead of the train)"),
+             ("none", None, None, "BS spacing 6.65 km here (at most 7 km), on alternating sides")]]
     for row in rows:
         x = 70
         for kind, c, dash, lab in row:
@@ -127,6 +165,10 @@ def fig2():
             elif kind == "joint":
                 F.add(line(x, y - 5, x + 30, y - 5, sw=2.6) + line(x + 12, y - 13, x + 12, y + 3, sw=1.6)
                       + line(x + 18, y - 13, x + 18, y + 3, sw=1.6)); dx = 38
+            elif kind == "sig":
+                F.add(signal(x + 4, y + 22, up=True, face_left=False, aspect="Y")); dx = 46
+            elif kind == "none":
+                dx = 0
             else:
                 F.add(rect(x, y - 15, 30, 20, fill="#D0D0D0", stroke="#404040", sw=1.2, rx=2)); dx = 38
             F.add(text(x + dx, y, lab, size=S, anchor="start", color="#404040"))

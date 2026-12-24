@@ -1,92 +1,99 @@
-"""MDPI Network article, Fig. 3: where the two sensors sit, vector (redrawn from the demonstrator's
-"KPTSh-5/7 and sensor" connection view, index.html commit 61474a0, in the article's own terms).
-(a) trackside sensor D1 at the KPTSh-5/7 output and its path over cable A to the area server;
-(b) onboard sensor D2 at the input of the ALSN receiver filter, and the comparator that takes K1 and K2.
-Python + SVG, no MATLAB. Usage: python3 fig_net_f3.py -> ../network-article/figures/Fig3_sensors_en.*"""
-from svglib import Fig, text, rect, line, poly, export, tower, server_stack, DARK
-from fig_cases import rails, joint, train, antenna, P1, P2, OK, F1, F2, S
+"""MDPI Network article, sensors figure in the demonstrator's own look (dark dispatcher style of
+index.html, commit 61474a0: navy panel, outlined rounded boxes, copper/fibre/direct links), redrawn as
+vector at >= 8 pt. (a) trackside sensor D1 path (sim view "KPTSh-5/7 and sensor"); (b) onboard sensor D2
+and comparator. Sim label "RBC" is the article's "area server". Python + SVG, no MATLAB.
+Usage: python3 fig_net_f3.py -> ../network-article/figures/Fig3_sensors_en.*"""
+from svglib import Fig, rect, line, poly, export
 from fig_net_f5 import text as rtext
 
 OUT = "../network-article/figures/"
-GB, GS = "#F2F2F2", "#7F7F7F"
+BG, BOX = "#0B1222", "#13203A"
+TXT, MUT = "#DCE3EE", "#9AA6B8"
+GREYB, GREEN, BLUE, CYAN, COPPER, YEL, ORG = "#8C99AE", "#2ECC55", "#3B82F6", "#38BDF8", "#B08A3E", "#FACC15", "#F59E0B"
+S = 16.5
 
 
-def box(F, x, y, w, h, label, fill=GB, stroke=GS, sw=1.4, bold=False, color=DARK):
-    F.add(rect(x, y, w, h, fill=fill, stroke=stroke, sw=sw, rx=5))
+def box(F, x, y, w, h, label, stroke=GREYB, sw=2.6, color=TXT, bold=False):
+    F.add(rect(x, y, w, h, fill=BOX, stroke=stroke, sw=sw, rx=9))
     lines = label.split("\n")
-    y0 = y + h / 2 + 5.5 - (len(lines) - 1) * 8.6
+    y0 = y + h / 2 + 6 - (len(lines) - 1) * 9.5
     for i, ln in enumerate(lines):
-        F.add(rtext(x + w / 2, y0 + i * 17.2, ln, size=S, weight="bold" if bold else "normal", color=color))
+        F.add(rtext(x + w / 2, y0 + i * 19, ln, size=S, weight="bold" if bold else "normal", color=color))
+
+
+def rails(F, x0, x1, y):
+    for yy in (y - 9, y + 9):
+        F.add(line(x0, yy, x1, yy, color="#C9D2DE", sw=3))
+    for x in (x0 + 8, x1 - 8):
+        F.add(line(x, y - 17, x, y + 17, color="#C9D2DE", sw=3))
 
 
 def fig3():
-    F = Fig(1000, 600)
-    # ---------------- (a) trackside
-    F.add(text(20, 34, "(a) Trackside sensor D1", size=17, anchor="start", weight="bold"))
-    ry = 118
-    F.add(rails(30, 200, ry))
-    for x in (40, 190):
-        F.add(joint(x, ry))
-    F.add(text(115, ry + 50, "track circuit, track I", size=S))
-    box(F, 236, 96, 70, 56, "TT")
-    box(F, 346, 90, 150, 68, "KPTSh-5/7\ncode transmitter")
-    box(F, 540, 90, 120, 68, "D1\ncode, I_D1", fill=F1, stroke=P1, sw=2, bold=True, color=P1)
-    box(F, 700, 96, 90, 56, "SFP")
-    F.add(line(200, ry + 6, 236, ry + 6, color="#A6762E", sw=2.4))
-    F.add(line(306, 124, 346, 124, color="#A6762E", sw=2.4))
-    F.add(line(496, 124, 540, 124, color="#A6762E", sw=2.4))
-    F.add(line(660, 124, 700, 124, color=P1, sw=2.4))
-    F.add(text(518, 112, "", size=S))
-    # cable A with BS22, BS23 and the area server
-    ya = 222
-    F.add(line(110, ya, 840, ya, color=P1, sw=3))
-    F.add(text(300, ya - 10, "fibre cable A", size=S, color=P1, weight="bold"))
-    F.add(poly([(745, 152), (745, 190), (690, 190), (690, ya)], color=P1, sw=2.4))
-    F.add(rect(683, ya - 7, 14, 14, fill="#FFFFFF", stroke=P1, sw=2))
-    box(F, 30, ya - 24, 80, 48, "BS22", fill="#DEEBF7", stroke="#1F4E79")
-    box(F, 840, ya - 24, 80, 48, "BS23", fill="#DEEBF7", stroke="#1F4E79")
-    F.add(poly([(880, ya + 24), (880, 274), (650, 274)], color=OK, sw=2.6))
-    F.add(server_stack(560, 258, w=40, n=2, uh=13, gap=3))
-    F.add(text(550, 279, "Area server 2", size=S, weight="bold", color="#385723", anchor="end"))
-    F.add(text(625, 268, "", size=S))
-    F.add(line(600, 274, 650, 274, color=OK, sw=2.6))
-    # ---------------- (b) onboard
-    F.add(line(20, 312, 980, 312, color="#D9D9D9", sw=1))
-    F.add(text(20, 346, "(b) Onboard sensor D2 and comparator", size=17, anchor="start", weight="bold"))
-    ry = 560
-    F.add(rails(30, 560, ry))
-    s, ax, rt = train(330, ry, HH=46, cars=1)
-    F.add(f'<g opacity="0.9">{s}</g>')
-    # receiving coils in front of the first axle
-    for cx in (470, 470):
-        F.add(rect(cx - 14, ry - 14, 28, 10, fill="#FFC000", stroke=DARK, sw=1.2, rx=2))
-    F.add(text(470, ry + 34, "receiving coils", size=S))
-    # onboard chain
-    y0 = 372
-    box(F, 420, y0, 100, 52, "filter")
-    box(F, 560, y0, 100, 52, "decoder")
-    box(F, 700, y0, 120, 52, "comparator", fill="#FFF2CC", stroke="#BF9000", bold=True)
-    box(F, 860, y0, 110, 52, "cab display")
-    box(F, 560, y0 + 92, 130, 52, "D2\ncode, U_D2", fill=F2, stroke=P2, sw=2, bold=True, color=P2)
-    box(F, 730, y0 + 92, 120, 52, "onboard radio")
-    F.add(poly([(470, ry - 14), (470, y0 + 52)], sw=2, a_end=True))
-    F.add(line(520, y0 + 26, 560, y0 + 26, sw=2, a_end=True))
-    F.add(line(660, y0 + 26, 700, y0 + 26, sw=2, a_end=True))
-    F.add(text(680, y0 + 16, "K1", size=S, weight="bold"))
-    F.add(line(820, y0 + 26, 860, y0 + 26, sw=2, a_end=True))
-    F.add(poly([(540, y0 + 26), (540, y0 + 118), (560, y0 + 118)], color=P2, sw=2, a_end=True))
-    F.add(f'<circle cx="540" cy="{y0 + 26}" r="4" fill="{P2}"/>')
-    F.add(line(690, y0 + 118, 730, y0 + 118, color=P2, sw=2, a_end=True))
-    F.add(text(710, y0 + 162, "D2 report", size=S, color=P2, anchor="middle"))
-    F.add(line(790, y0 + 92, 790, y0 + 52, color=P2, sw=2, a_end=True))
-    F.add(text(800, y0 + 76, "K2", size=S, weight="bold", color=P2, anchor="start"))
-    F.add(line(850, y0 + 118, 880, y0 + 118, color=P2, sw=2))
-    F.add(antenna(880, y0 + 118, P2))
-    F.add(text(894, y0 + 100, "radio K2 in,", size=S, color=P2, anchor="start"))
-    F.add(text(894, y0 + 118, "D2 report out", size=S, color=P2, anchor="start"))
+    F = Fig(1000, 640)
+    F.add(rect(2, 2, 996, 636, fill=BG, stroke="#22304A", sw=2, rx=14))
+    # ---------------- (a) trackside D1
+    F.add(rtext(24, 40, "(a) Trackside sensor D1", size=17, anchor="start", weight="bold", color=CYAN))
+    yr = 104
+    rails(F, 30, 200, yr)
+    F.add(rtext(115, yr + 44, "track circuit, track I", size=S, color=MUT))
+    box(F, 236, 80, 74, 50, "TT")
+    box(F, 350, 72, 190, 66, "KPTSh-5/7")
+    F.add(f'<circle cx="{514}" cy="105" r="11" fill="{GREEN}"/>')
+    box(F, 580, 80, 120, 50, "D1", stroke=GREEN, bold=True)
+    box(F, 740, 80, 104, 50, "SFP", stroke=BLUE)
+    for x1, x2 in ((200, 236), (310, 350), (540, 580)):
+        F.add(line(x1, 105, x2, 105, color=COPPER, sw=3))
+    F.add(line(700, 105, 740, 105, color=BLUE, sw=3))
+    F.add(rtext(640, 156, "code, I_D1", size=S, color=GREEN))
+    ya = 232
+    box(F, 30, ya - 25, 104, 50, "BS22", stroke=BLUE)
+    box(F, 846, ya - 25, 120, 50, "BS23", stroke=BLUE)
+    F.add(line(134, ya, 700, ya, color=BLUE, sw=4.5))
+    F.add(line(714, ya, 846, ya, color=GREEN, sw=4.5))
+    F.add(rtext(300, ya - 14, "fibre cable A", size=S, color=TXT))
+    F.add(poly([(792, 130), (792, 176), (707, 176), (707, ya - 8)], color=BLUE, sw=3))
+    F.add(rect(698, ya - 9, 18, 18, fill=BG, stroke=BLUE, sw=2.6))
+    F.add(poly([(906, ya + 25), (906, 300), (640, 300)], color=GREEN, sw=4))
+    F.add(rtext(918, 278, "direct", size=S, color=MUT, anchor="start"))
+    box(F, 360, 275, 280, 50, "Area server 2 · Gulistan", stroke=CYAN)
+    # ---------------- (b) onboard D2
+    F.add(line(24, 352, 976, 352, color="#22304A", sw=2))
+    F.add(rtext(24, 388, "(b) Onboard sensor D2 and comparator", size=17, anchor="start", weight="bold", color=CYAN))
+    yr = 596
+    rails(F, 30, 290, yr)
+    for cx in (110, 220):
+        F.add(rect(cx - 22, yr - 30, 44, 14, fill=YEL, stroke="#7A5C00", sw=1.6, rx=3))
+    F.add(rtext(310, yr + 6, "receiving coils", size=S, color=MUT, anchor="start"))
+    yb = 420
+    box(F, 120, yb, 120, 52, "filter")
+    box(F, 300, yb, 120, 52, "decoder")
+    box(F, 480, yb, 160, 52, "comparator", stroke=ORG, bold=True)
+    box(F, 700, yb, 140, 52, "cab display")
+    box(F, 300, yb + 96, 150, 56, "D2", stroke=GREEN, bold=True)
+    box(F, 520, yb + 96, 160, 56, "onboard radio", stroke=BLUE)
+    F.add(rtext(375, yb + 86, "code, U_D2", size=S, color=GREEN))
+    F.add(line(110, yr - 30, 220, yr - 30, color=COPPER, sw=3))
+    F.add(poly([(165, yr - 30), (165, yb + 52)], color=COPPER, sw=3, a_end=True, hs=12))
+    F.add(line(240, yb + 26, 300, yb + 26, color=COPPER, sw=3, a_end=True, hs=12))
+    F.add(line(420, yb + 26, 480, yb + 26, color=TXT, sw=3, a_end=True, hs=12))
+    F.add(rtext(450, yb + 14, "K1", size=S, weight="bold", color=TXT))
+    F.add(line(640, yb + 26, 700, yb + 26, color=TXT, sw=3, a_end=True, hs=12))
+    F.add(line(165, yb + 124, 300, yb + 124, color=GREEN, sw=3, a_end=True, hs=12))
+    F.add(f'<circle cx="165" cy="{yb + 124}" r="6" fill="{GREEN}"/>')
+    F.add(line(450, yb + 124, 520, yb + 124, color=GREEN, sw=3, a_end=True, hs=12))
+    F.add(rtext(485, yb + 112, "report", size=S, color=GREEN))
+    F.add(line(600, yb + 96, 600, yb + 52, color=BLUE, sw=3, a_end=True, hs=12))
+    F.add(rtext(612, yb + 80, "K2", size=S, weight="bold", color=BLUE, anchor="start"))
+    # radio link to BS23
+    F.add(line(680, yb + 124, 760, yb + 124, color=BLUE, sw=3))
+    F.add(line(760, yb + 124, 760, yb + 98, color=BLUE, sw=3))
+    for r in (10, 18):
+        F.add(f'<path d="M{760 - r},{yb + 98 - r * 0.2} A{r},{r} 0 0 1 {760 + r},{yb + 98 - r * 0.2}" fill="none" stroke="{BLUE}" stroke-width="2.4"/>')
+    F.add(line(790, yb + 112, 846, yb + 112, color=BLUE, sw=2.6, dash="8,6", a_start=True, a_end=True, hs=11))
+    box(F, 846, yb + 88, 120, 50, "BS23", stroke=BLUE)
+    F.add(rtext(818, yb + 166, "radio: K2 in, D2 report out", size=S, color=MUT))
     export(F, "Fig3_sensors_en", outdir=OUT)
 
 
 if __name__ == "__main__":
-    fig3()
-    print("done")
+    fig3(); print("done")

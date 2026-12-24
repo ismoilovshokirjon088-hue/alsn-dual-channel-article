@@ -1,100 +1,91 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="184.6mm" height="96.0mm" viewBox="0 0 1000 520" font-family="Calibri, Carlito, Arial, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" width="184.6mm" height="101.2mm" viewBox="0 0 1000 548" font-family="Calibri, Carlito, Arial, sans-serif" xmlns:c2pa="http://c2pa.org/manifest">
 <defs></defs>
-<rect x="0" y="0" width="1000" height="520" fill="#FFFFFF"/>
-<rect x="20" y="14" width="470" height="232" rx="6" fill="#FFFFFF" stroke="#7F7F7F" stroke-width="1.4" fill-opacity="1"/>
-<text x="34" y="40.0" font-size="15.4" text-anchor="start" font-weight="bold" font-style="normal" fill="#262626">(a) Both codes agree</text>
-<rect x="36" y="54" width="74" height="176" rx="5" fill="#F7F8FA" stroke="#BFBFBF" stroke-width="1" fill-opacity="1"/>
-<circle cx="56" cy="76" r="13" fill="#E7E9EE" stroke="#A6A6A6" stroke-width="1.2"/>
-<text x="80" y="81.5" font-size="15.4" text-anchor="start" font-weight="normal" font-style="normal" fill="#7F7F7F">G</text>
-<circle cx="56" cy="109" r="13" fill="#FFC000" stroke="#262626" stroke-width="1.4"/>
-<text x="80" y="114.5" font-size="15.4" text-anchor="start" font-weight="bold" font-style="normal" fill="#262626">Y</text>
-<circle cx="56" cy="142" r="13" fill="#E7E9EE" stroke="#A6A6A6" stroke-width="1.2"/>
-<text x="80" y="147.5" font-size="15.4" text-anchor="start" font-weight="normal" font-style="normal" fill="#7F7F7F">RY</text>
-<circle cx="56" cy="175" r="13" fill="#E7E9EE" stroke="#A6A6A6" stroke-width="1.2"/>
-<text x="80" y="180.5" font-size="15.4" text-anchor="start" font-weight="normal" font-style="normal" fill="#7F7F7F">R</text>
-<circle cx="56" cy="208" r="13" fill="#E7E9EE" stroke="#A6A6A6" stroke-width="1.2"/>
-<text x="80" y="213.5" font-size="15.4" text-anchor="start" font-weight="normal" font-style="normal" fill="#7F7F7F">W</text>
-<text x="136" y="84.0" font-size="15.4" text-anchor="start" font-weight="normal" font-style="normal" fill="#262626">rail code K1</text>
-<rect x="320" y="66" width="62" height="26" rx="3" fill="#FFC000" stroke="#262626" stroke-width="1.4" fill-opacity="1"/>
-<text x="351" y="84.0" font-size="15.4" text-anchor="middle" font-weight="bold" font-style="normal" fill="#262626">Y</text>
-<text x="136" y="126.0" font-size="15.4" text-anchor="start" font-weight="normal" font-style="normal" fill="#C55A11">radio code K2</text>
-<rect x="320" y="108" width="62" height="26" rx="3" fill="#FFC000" stroke="#C55A11" stroke-width="2.4" fill-opacity="1"/>
-<text x="351" y="126.0" font-size="15.4" text-anchor="middle" font-weight="bold" font-style="normal" fill="#262626">Y</text>
-<line x1="136.0" y1="146.0" x2="474.0" y2="146.0" stroke="#BFBFBF" stroke-width="1" stroke-linecap="butt"/>
-<text x="136" y="172.0" font-size="15.4" text-anchor="start" font-weight="bold" font-style="normal" fill="#262626">cab shows</text>
-<rect x="320" y="154" width="62" height="26" rx="3" fill="#FFC000" stroke="#262626" stroke-width="1.4" fill-opacity="1"/>
-<text x="351" y="172.0" font-size="15.4" text-anchor="middle" font-weight="bold" font-style="normal" fill="#262626">Y</text>
-<text x="136" y="210.0" font-size="15.4" text-anchor="start" font-weight="normal" font-style="normal" fill="#385723">match</text>
-<rect x="510" y="14" width="470" height="232" rx="6" fill="#FFFFFF" stroke="#7F7F7F" stroke-width="1.4" fill-opacity="1"/>
-<text x="524" y="40.0" font-size="15.4" text-anchor="start" font-weight="bold" font-style="normal" fill="#262626">(b) Codes differ</text>
-<rect x="526" y="54" width="74" height="176" rx="5" fill="#F7F8FA" stroke="#BFBFBF" stroke-width="1" fill-opacity="1"/>
-<circle cx="546" cy="76" r="13" fill="#E7E9EE" stroke="#A6A6A6" stroke-width="1.2"/>
-<text x="570" y="81.5" font-size="15.4" text-anchor="start" font-weight="normal" font-style="normal" fill="#7F7F7F">G</text>
-<circle cx="546" cy="109" r="13" fill="#FFC000" stroke="#262626" stroke-width="1.4"/>
-<text x="570" y="114.5" font-size="15.4" text-anchor="start" font-weight="bold" font-style="normal" fill="#262626">Y</text>
-<circle cx="546" cy="142" r="13" fill="#E7E9EE" stroke="#A6A6A6" stroke-width="1.2"/>
-<text x="570" y="147.5" font-size="15.4" text-anchor="start" font-weight="normal" font-style="normal" fill="#7F7F7F">RY</text>
-<circle cx="546" cy="175" r="13" fill="#E7E9EE" stroke="#A6A6A6" stroke-width="1.2"/>
-<text x="570" y="180.5" font-size="15.4" text-anchor="start" font-weight="normal" font-style="normal" fill="#7F7F7F">R</text>
-<circle cx="546" cy="208" r="13" fill="#E7E9EE" stroke="#A6A6A6" stroke-width="1.2"/>
-<text x="570" y="213.5" font-size="15.4" text-anchor="start" font-weight="normal" font-style="normal" fill="#7F7F7F">W</text>
-<text x="626" y="84.0" font-size="15.4" text-anchor="start" font-weight="normal" font-style="normal" fill="#262626">rail code K1</text>
-<rect x="810" y="66" width="62" height="26" rx="3" fill="#00A651" stroke="#262626" stroke-width="1.4" fill-opacity="1"/>
-<text x="841" y="84.0" font-size="15.4" text-anchor="middle" font-weight="bold" font-style="normal" fill="#FFFFFF">G</text>
-<text x="626" y="126.0" font-size="15.4" text-anchor="start" font-weight="normal" font-style="normal" fill="#C55A11">radio code K2</text>
-<rect x="810" y="108" width="62" height="26" rx="3" fill="#FFC000" stroke="#C55A11" stroke-width="2.4" fill-opacity="1"/>
-<text x="841" y="126.0" font-size="15.4" text-anchor="middle" font-weight="bold" font-style="normal" fill="#262626">Y</text>
-<line x1="626.0" y1="146.0" x2="964.0" y2="146.0" stroke="#BFBFBF" stroke-width="1" stroke-linecap="butt"/>
-<text x="626" y="172.0" font-size="15.4" text-anchor="start" font-weight="bold" font-style="normal" fill="#262626">cab shows</text>
-<rect x="810" y="154" width="62" height="26" rx="3" fill="#FFC000" stroke="#262626" stroke-width="1.4" fill-opacity="1"/>
-<text x="841" y="172.0" font-size="15.4" text-anchor="middle" font-weight="bold" font-style="normal" fill="#262626">Y</text>
-<text x="626" y="210.0" font-size="15.4" text-anchor="start" font-weight="normal" font-style="normal" fill="#C00000">stricter code shown, dispatcher alerted</text>
-<rect x="20" y="262" width="470" height="232" rx="6" fill="#FFFFFF" stroke="#7F7F7F" stroke-width="1.4" fill-opacity="1"/>
-<text x="34" y="288.0" font-size="15.4" text-anchor="start" font-weight="bold" font-style="normal" fill="#262626">(c) Rail code lost</text>
-<rect x="36" y="302" width="74" height="176" rx="5" fill="#F7F8FA" stroke="#BFBFBF" stroke-width="1" fill-opacity="1"/>
-<circle cx="56" cy="324" r="13" fill="#00A651" stroke="#262626" stroke-width="1.4"/>
-<text x="80" y="329.5" font-size="15.4" text-anchor="start" font-weight="bold" font-style="normal" fill="#262626">G</text>
-<circle cx="56" cy="357" r="13" fill="#E7E9EE" stroke="#A6A6A6" stroke-width="1.2"/>
-<text x="80" y="362.5" font-size="15.4" text-anchor="start" font-weight="normal" font-style="normal" fill="#7F7F7F">Y</text>
-<circle cx="56" cy="390" r="13" fill="#E7E9EE" stroke="#A6A6A6" stroke-width="1.2"/>
-<text x="80" y="395.5" font-size="15.4" text-anchor="start" font-weight="normal" font-style="normal" fill="#7F7F7F">RY</text>
-<circle cx="56" cy="423" r="13" fill="#E7E9EE" stroke="#A6A6A6" stroke-width="1.2"/>
-<text x="80" y="428.5" font-size="15.4" text-anchor="start" font-weight="normal" font-style="normal" fill="#7F7F7F">R</text>
-<circle cx="56" cy="456" r="13" fill="#E7E9EE" stroke="#A6A6A6" stroke-width="1.2"/>
-<text x="80" y="461.5" font-size="15.4" text-anchor="start" font-weight="normal" font-style="normal" fill="#7F7F7F">W</text>
-<text x="136" y="332.0" font-size="15.4" text-anchor="start" font-weight="normal" font-style="normal" fill="#262626">rail code K1</text>
-<rect x="320" y="314" width="62" height="26" rx="3" fill="#F2F2F2" stroke="#7F7F7F" stroke-width="1.4" fill-opacity="1"/>
-<text x="351" y="332.0" font-size="15.4" text-anchor="middle" font-weight="bold" font-style="normal" fill="#7F7F7F">no code</text>
-<text x="136" y="374.0" font-size="15.4" text-anchor="start" font-weight="normal" font-style="normal" fill="#C55A11">radio code K2</text>
-<rect x="320" y="356" width="62" height="26" rx="3" fill="#00A651" stroke="#C55A11" stroke-width="2.4" fill-opacity="1"/>
-<text x="351" y="374.0" font-size="15.4" text-anchor="middle" font-weight="bold" font-style="normal" fill="#FFFFFF">G</text>
-<line x1="136.0" y1="394.0" x2="474.0" y2="394.0" stroke="#BFBFBF" stroke-width="1" stroke-linecap="butt"/>
-<text x="136" y="420.0" font-size="15.4" text-anchor="start" font-weight="bold" font-style="normal" fill="#262626">cab shows</text>
-<rect x="320" y="402" width="62" height="26" rx="3" fill="#00A651" stroke="#262626" stroke-width="1.4" fill-opacity="1"/>
-<text x="351" y="420.0" font-size="15.4" text-anchor="middle" font-weight="bold" font-style="normal" fill="#FFFFFF">G</text>
-<text x="136" y="458.0" font-size="15.4" text-anchor="start" font-weight="normal" font-style="normal" fill="#C55A11">radio code used (authentic, fresh)</text>
-<rect x="510" y="262" width="470" height="232" rx="6" fill="#FFFFFF" stroke="#7F7F7F" stroke-width="1.4" fill-opacity="1"/>
-<text x="524" y="288.0" font-size="15.4" text-anchor="start" font-weight="bold" font-style="normal" fill="#262626">(d) Neither code present</text>
-<rect x="526" y="302" width="74" height="176" rx="5" fill="#F7F8FA" stroke="#BFBFBF" stroke-width="1" fill-opacity="1"/>
-<circle cx="546" cy="324" r="13" fill="#E7E9EE" stroke="#A6A6A6" stroke-width="1.2"/>
-<text x="570" y="329.5" font-size="15.4" text-anchor="start" font-weight="normal" font-style="normal" fill="#7F7F7F">G</text>
-<circle cx="546" cy="357" r="13" fill="#E7E9EE" stroke="#A6A6A6" stroke-width="1.2"/>
-<text x="570" y="362.5" font-size="15.4" text-anchor="start" font-weight="normal" font-style="normal" fill="#7F7F7F">Y</text>
-<circle cx="546" cy="390" r="13" fill="#E7E9EE" stroke="#A6A6A6" stroke-width="1.2"/>
-<text x="570" y="395.5" font-size="15.4" text-anchor="start" font-weight="normal" font-style="normal" fill="#7F7F7F">RY</text>
-<circle cx="546" cy="423" r="13" fill="#E7E9EE" stroke="#A6A6A6" stroke-width="1.2"/>
-<text x="570" y="428.5" font-size="15.4" text-anchor="start" font-weight="normal" font-style="normal" fill="#7F7F7F">R</text>
-<circle cx="546" cy="456" r="13" fill="#F2F2F2" stroke="#262626" stroke-width="1.4"/>
-<text x="570" y="461.5" font-size="15.4" text-anchor="start" font-weight="bold" font-style="normal" fill="#262626">W</text>
-<text x="626" y="332.0" font-size="15.4" text-anchor="start" font-weight="normal" font-style="normal" fill="#262626">rail code K1</text>
-<rect x="810" y="314" width="62" height="26" rx="3" fill="#F2F2F2" stroke="#7F7F7F" stroke-width="1.4" fill-opacity="1"/>
-<text x="841" y="332.0" font-size="15.4" text-anchor="middle" font-weight="bold" font-style="normal" fill="#7F7F7F">no code</text>
-<text x="626" y="374.0" font-size="15.4" text-anchor="start" font-weight="normal" font-style="normal" fill="#C55A11">radio code K2</text>
-<rect x="810" y="356" width="62" height="26" rx="3" fill="#F2F2F2" stroke="#7F7F7F" stroke-width="1.4" fill-opacity="1"/>
-<text x="841" y="374.0" font-size="15.4" text-anchor="middle" font-weight="bold" font-style="normal" fill="#7F7F7F">no code</text>
-<line x1="626.0" y1="394.0" x2="964.0" y2="394.0" stroke="#BFBFBF" stroke-width="1" stroke-linecap="butt"/>
-<text x="626" y="420.0" font-size="15.4" text-anchor="start" font-weight="bold" font-style="normal" fill="#262626">cab shows</text>
-<rect x="810" y="402" width="62" height="26" rx="3" fill="#F2F2F2" stroke="#262626" stroke-width="1.4" fill-opacity="1"/>
-<text x="841" y="420.0" font-size="15.4" text-anchor="middle" font-weight="bold" font-style="normal" fill="#262626">W</text>
-<text x="626" y="458.0" font-size="15.4" text-anchor="start" font-weight="normal" font-style="normal" fill="#262626">white aspect, no code</text>
-</svg>
+<rect x="0" y="0" width="1000" height="548" fill="#FFFFFF"/>
+<rect x="0" y="0" width="1000" height="548" rx="0" fill="#0B1222" stroke="none" stroke-width="1.2" fill-opacity="1"/>
+<rect x="10" y="10" width="486" height="258" rx="12" fill="#050A14" stroke="#22304A" stroke-width="2.4" fill-opacity="1"/>
+<text x="28" y="42.0" font-size="17" text-anchor="start" font-weight="bold" font-style="normal" fill="#38BDF8">(a) Both codes agree</text>
+<line x1="24.0" y1="56.0" x2="482.0" y2="56.0" stroke="#22304A" stroke-width="1.6" stroke-linecap="butt"/>
+<circle cx="52" cy="86" r="14" fill="#1B2740" stroke="#33415C" stroke-width="1.6"/>
+<text x="76" y="92.0" font-size="16.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#9AA6B8">G</text>
+<circle cx="52" cy="124" r="19" fill="#FACC15" fill-opacity="0.25"/>
+<circle cx="52" cy="124" r="14" fill="#FACC15" stroke="#33415C" stroke-width="1.6"/>
+<text x="76" y="130.0" font-size="16.5" text-anchor="start" font-weight="bold" font-style="normal" fill="#DCE3EE">Y</text>
+<circle cx="52" cy="162" r="14" fill="#1B2740" stroke="#33415C" stroke-width="1.6"/>
+<text x="76" y="168.0" font-size="16.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#9AA6B8">RY</text>
+<circle cx="52" cy="200" r="14" fill="#1B2740" stroke="#33415C" stroke-width="1.6"/>
+<text x="76" y="206.0" font-size="16.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#9AA6B8">R</text>
+<circle cx="52" cy="238" r="14" fill="#1B2740" stroke="#33415C" stroke-width="1.6"/>
+<text x="76" y="244.0" font-size="16.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#9AA6B8">W</text>
+<text x="122" y="88.0" font-size="16.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#9AA6B8">Code from the rails (ALSN)</text>
+<text x="122" y="110.0" font-size="16.5" text-anchor="start" font-weight="bold" font-style="normal" fill="#DCE3EE">Y</text>
+<text x="122" y="140.0" font-size="16.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#9AA6B8">Code by radio (KPTSh → server → BS)</text>
+<circle cx="129" cy="156" r="7" fill="#FACC15"/>
+<text x="144" y="162.0" font-size="16.5" text-anchor="start" font-weight="bold" font-style="normal" fill="#DCE3EE">Y</text>
+<text x="122" y="192.0" font-size="16.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#9AA6B8">Code check</text>
+<text x="122" y="214.0" font-size="16.5" text-anchor="start" font-weight="bold" font-style="normal" fill="#2ECC55">codes agree: Y</text>
+<rect x="504" y="10" width="486" height="258" rx="12" fill="#050A14" stroke="#22304A" stroke-width="2.4" fill-opacity="1"/>
+<text x="522" y="42.0" font-size="17" text-anchor="start" font-weight="bold" font-style="normal" fill="#38BDF8">(b) Codes differ</text>
+<line x1="518.0" y1="56.0" x2="976.0" y2="56.0" stroke="#22304A" stroke-width="1.6" stroke-linecap="butt"/>
+<circle cx="546" cy="86" r="14" fill="#1B2740" stroke="#33415C" stroke-width="1.6"/>
+<text x="570" y="92.0" font-size="16.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#9AA6B8">G</text>
+<circle cx="546" cy="124" r="19" fill="#FACC15" fill-opacity="0.25"/>
+<circle cx="546" cy="124" r="14" fill="#FACC15" stroke="#33415C" stroke-width="1.6"/>
+<text x="570" y="130.0" font-size="16.5" text-anchor="start" font-weight="bold" font-style="normal" fill="#DCE3EE">Y</text>
+<circle cx="546" cy="162" r="14" fill="#1B2740" stroke="#33415C" stroke-width="1.6"/>
+<text x="570" y="168.0" font-size="16.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#9AA6B8">RY</text>
+<circle cx="546" cy="200" r="14" fill="#1B2740" stroke="#33415C" stroke-width="1.6"/>
+<text x="570" y="206.0" font-size="16.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#9AA6B8">R</text>
+<circle cx="546" cy="238" r="14" fill="#1B2740" stroke="#33415C" stroke-width="1.6"/>
+<text x="570" y="244.0" font-size="16.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#9AA6B8">W</text>
+<text x="616" y="88.0" font-size="16.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#9AA6B8">Code from the rails (ALSN)</text>
+<text x="616" y="110.0" font-size="16.5" text-anchor="start" font-weight="bold" font-style="normal" fill="#DCE3EE">G</text>
+<text x="616" y="140.0" font-size="16.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#9AA6B8">Code by radio (KPTSh → server → BS)</text>
+<circle cx="623" cy="156" r="7" fill="#FACC15"/>
+<text x="638" y="162.0" font-size="16.5" text-anchor="start" font-weight="bold" font-style="normal" fill="#DCE3EE">Y</text>
+<text x="616" y="192.0" font-size="16.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#9AA6B8">Code check</text>
+<text x="616" y="214.0" font-size="16.5" text-anchor="start" font-weight="bold" font-style="normal" fill="#FACC15">codes differ, the stricter</text>
+<text x="616" y="235.0" font-size="16.5" text-anchor="start" font-weight="bold" font-style="normal" fill="#FACC15">is shown: Y; dispatcher alerted</text>
+<rect x="10" y="280" width="486" height="258" rx="12" fill="#050A14" stroke="#22304A" stroke-width="2.4" fill-opacity="1"/>
+<text x="28" y="312.0" font-size="17" text-anchor="start" font-weight="bold" font-style="normal" fill="#38BDF8">(c) Rail code lost</text>
+<line x1="24.0" y1="326.0" x2="482.0" y2="326.0" stroke="#22304A" stroke-width="1.6" stroke-linecap="butt"/>
+<circle cx="52" cy="356" r="19" fill="#2ECC55" fill-opacity="0.25"/>
+<circle cx="52" cy="356" r="14" fill="#2ECC55" stroke="#33415C" stroke-width="1.6"/>
+<text x="76" y="362.0" font-size="16.5" text-anchor="start" font-weight="bold" font-style="normal" fill="#DCE3EE">G</text>
+<circle cx="52" cy="394" r="14" fill="#1B2740" stroke="#33415C" stroke-width="1.6"/>
+<text x="76" y="400.0" font-size="16.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#9AA6B8">Y</text>
+<circle cx="52" cy="432" r="14" fill="#1B2740" stroke="#33415C" stroke-width="1.6"/>
+<text x="76" y="438.0" font-size="16.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#9AA6B8">RY</text>
+<circle cx="52" cy="470" r="14" fill="#1B2740" stroke="#33415C" stroke-width="1.6"/>
+<text x="76" y="476.0" font-size="16.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#9AA6B8">R</text>
+<circle cx="52" cy="508" r="14" fill="#1B2740" stroke="#33415C" stroke-width="1.6"/>
+<text x="76" y="514.0" font-size="16.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#9AA6B8">W</text>
+<text x="122" y="358.0" font-size="16.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#9AA6B8">Code from the rails (ALSN)</text>
+<text x="122" y="380.0" font-size="16.5" text-anchor="start" font-weight="bold" font-style="normal" fill="#FACC15">no data</text>
+<text x="122" y="410.0" font-size="16.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#9AA6B8">Code by radio (KPTSh → server → BS)</text>
+<circle cx="129" cy="426" r="7" fill="#2ECC55"/>
+<text x="144" y="432.0" font-size="16.5" text-anchor="start" font-weight="bold" font-style="normal" fill="#DCE3EE">G</text>
+<text x="122" y="462.0" font-size="16.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#9AA6B8">Code check</text>
+<text x="122" y="484.0" font-size="16.5" text-anchor="start" font-weight="bold" font-style="normal" fill="#FACC15">no code from the rails,</text>
+<text x="122" y="505.0" font-size="16.5" text-anchor="start" font-weight="bold" font-style="normal" fill="#FACC15">the radio code is used: G</text>
+<rect x="504" y="280" width="486" height="258" rx="12" fill="#050A14" stroke="#22304A" stroke-width="2.4" fill-opacity="1"/>
+<text x="522" y="312.0" font-size="17" text-anchor="start" font-weight="bold" font-style="normal" fill="#38BDF8">(d) Neither code present</text>
+<line x1="518.0" y1="326.0" x2="976.0" y2="326.0" stroke="#22304A" stroke-width="1.6" stroke-linecap="butt"/>
+<circle cx="546" cy="356" r="14" fill="#1B2740" stroke="#33415C" stroke-width="1.6"/>
+<text x="570" y="362.0" font-size="16.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#9AA6B8">G</text>
+<circle cx="546" cy="394" r="14" fill="#1B2740" stroke="#33415C" stroke-width="1.6"/>
+<text x="570" y="400.0" font-size="16.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#9AA6B8">Y</text>
+<circle cx="546" cy="432" r="14" fill="#1B2740" stroke="#33415C" stroke-width="1.6"/>
+<text x="570" y="438.0" font-size="16.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#9AA6B8">RY</text>
+<circle cx="546" cy="470" r="14" fill="#1B2740" stroke="#33415C" stroke-width="1.6"/>
+<text x="570" y="476.0" font-size="16.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#9AA6B8">R</text>
+<circle cx="546" cy="508" r="19" fill="#F1F5F9" fill-opacity="0.25"/>
+<circle cx="546" cy="508" r="14" fill="#F1F5F9" stroke="#33415C" stroke-width="1.6"/>
+<text x="570" y="514.0" font-size="16.5" text-anchor="start" font-weight="bold" font-style="normal" fill="#DCE3EE">W</text>
+<text x="616" y="358.0" font-size="16.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#9AA6B8">Code from the rails (ALSN)</text>
+<text x="616" y="380.0" font-size="16.5" text-anchor="start" font-weight="bold" font-style="normal" fill="#FACC15">no data</text>
+<text x="616" y="410.0" font-size="16.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#9AA6B8">Code by radio (KPTSh → server → BS)</text>
+<text x="616" y="432.0" font-size="16.5" text-anchor="start" font-weight="bold" font-style="normal" fill="#FACC15">no data</text>
+<text x="616" y="462.0" font-size="16.5" text-anchor="start" font-weight="normal" font-style="normal" fill="#9AA6B8">Code check</text>
+<text x="616" y="484.0" font-size="16.5" text-anchor="start" font-weight="bold" font-style="normal" fill="#FACC15">no code from the rails or radio:</text>
+<text x="616" y="505.0" font-size="16.5" text-anchor="start" font-weight="bold" font-style="normal" fill="#FACC15">white</text>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTphOWY5YjRmZC1jZjIyLTRhZDctYjM0OC05Y2FmZGQ0Y2Q2OTgAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaKZrrWkpbKvk+GwlV24R1wQAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDo5NWJiMzU4NS1mNjIzLTQwYWEtYWNhMi05OWRmZTcwMmNiY2FscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoUHSK/0AAdlzAlZP5fZm3zQAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggFONSkMjMJVznuqpztKgBMDkPhB7HSRSs1LnFEaSH/5qkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaDTsCD1DTokroYjmgik6wdEAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIPtUVODWkYNe+mh5OWPwVJ1t5X3g/LauNHzux/52liyPZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GShxZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOmE5ZjliNGZkLWNmMjItNGFkNy1iMzQ4LTljYWZkZDRjZDY5OC9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjY2MDE0ODBmLWJjMjEtNGE3Yy04ODMyLTcyYzZjMWZiNmNmN3JjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCAU41KQyMwlXOe6qnO0qAEwOQ+EHsdJFKzUucURpIf/mqJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggWA/wL7ZJqMqQamb5X0lO7IxQjDEk/9uuVJNxxYH+b5qiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFgg6i2NEnFHi5udk/p86/eg2EKM+u4SYL6Eahj7mM9ZCkR0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQCvRR2fRZby6Y5m6c77DIYvMLFUQfhVFrlW4HHpd+5PwJqE0s27g2BOEQxZEsNhphMXuODk/ux5n2Y696kxNZCM=</c2pa:manifest></metadata></svg>
